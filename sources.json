@@ -21,6 +21,13 @@
       "asset_pattern": "(?i)^vi-patch.*\\.elf$",
       "description": "GTA VI patch pack (game v01.002.001): 60 FPS, PS5 preset on Pro, weather fix, hidden settings, FOV. Load before the game. Config: /data/vi-patch/vipatch.txt",
       "category": "Game Patches"
+    },
+    {
+      "name": "auto-mvfg120",
+      "repo": "Swordpdf/ps5-mvfg",
+      "asset_pattern": "(?i)^auto-mvfg120\\.elf$",
+      "description": "Experimental frame generation for GTA VI (PPSA38500) on PS5 Pro: 40 to 120 FPS using the game's motion vectors.",
+      "category": "Game Patches"
     }
   ]
 }
