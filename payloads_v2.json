@@ -3,15 +3,15 @@
   "payloads": [
     {
       "name": "GTAVI-UnlockFPS",
-      "filename": "GTAVI.UnlockFPS_v1.20.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf",
+      "filename": "GTAVI.UnlockFPS_v1.21.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf",
       "description": "GTA VI FPS unlocker (game v01.002.001). Load BEFORE starting the game. Settings: /data/gtavi-unlockfps/fps.txt",
       "last_update": "2026-11-30",
-      "version": "v1.20",
+      "version": "v1.21",
       "category": "Game Patches",
-      "checksum": "62458e07ec2dc84de3fd5aaa96cfa749a0d281f5bdcc1fd60e492db8cbfe88b6"
+      "checksum": "e3ef72d0d9981a6220c27b396803fa93d82827295574e82bc3431cffebd6d748"
     },
     {
       "name": "PoorDS4",
