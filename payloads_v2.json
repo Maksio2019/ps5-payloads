@@ -40,14 +40,14 @@
     {
       "name": "auto-mvfg120",
       "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.7/auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-mvfg120.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.7/auto-mvfg120.elf",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-mvfg120.elf",
       "description": "Experimental frame generation for GTA VI (PPSA38500) on PS5 Pro: 40 to 120 FPS using the game's motion vectors.",
       "last_update": "2026-12-02",
-      "version": "v0.7",
+      "version": "v0.8",
       "category": "Game Patches",
-      "checksum": "bd570cf552a4b38d28527575b766c6201cb324bea1c487cb0c6dccc7492fdc60"
+      "checksum": "0e11382f54fe54ef715c71aff9113c8cc4cc601d9c8a5240fa45304d3ce5933f"
     }
   ]
 }
