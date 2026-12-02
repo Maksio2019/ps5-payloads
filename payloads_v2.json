@@ -3,15 +3,15 @@
   "payloads": [
     {
       "name": "GTAVI-UnlockFPS",
-      "filename": "GTAVI.UnlockFPS_v1.30.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+      "filename": "GTAVI.UnlockFPS_v1.32.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
       "description": "GTA VI FPS unlocker (game v01.002.001). Load BEFORE starting the game. Settings: /data/gtavi-unlockfps/fps.txt",
-      "last_update": "2026-12-01",
-      "version": "v1.30",
+      "last_update": "2026-12-02",
+      "version": "v1.32",
       "category": "Game Patches",
-      "checksum": "bd29e3fda4bad8d009454e6490350ad32db6410a3f77d6514d9e242d6df10dd0"
+      "checksum": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992"
     },
     {
       "name": "PoorDS4",
@@ -28,26 +28,26 @@
     {
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
       "description": "GTA VI patch pack (game v01.002.001): 60 FPS, PS5 preset on Pro, weather fix, hidden settings, FOV. Load before the game. Config: /data/vi-patch/vipatch.txt",
-      "last_update": "2026-12-01",
-      "version": "v1.9",
+      "last_update": "2026-12-02",
+      "version": "v1.9.1",
       "category": "Game Patches",
-      "checksum": "724c25cc75e12e450c3b133fb703f1cd07d9a5a1241a548b5ceaa2060ab0193f"
+      "checksum": "38334bccd19fa12fe86b430b41873c0c635ec558c51f3ff53f03a487fa48eb2b"
     },
     {
       "name": "auto-mvfg120",
       "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5.1/auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.7/auto-mvfg120.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5.1/auto-mvfg120.elf",
+      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.7/auto-mvfg120.elf",
       "description": "Experimental frame generation for GTA VI (PPSA38500) on PS5 Pro: 40 to 120 FPS using the game's motion vectors.",
-      "last_update": "2026-12-01",
-      "version": "v0.5.1",
+      "last_update": "2026-12-02",
+      "version": "v0.7",
       "category": "Game Patches",
-      "checksum": "be0cdc6c0da345d7fd8ade168f6a80652fe776cf4428d99d8f66641015967e15"
+      "checksum": "bd570cf552a4b38d28527575b766c6201cb324bea1c487cb0c6dccc7492fdc60"
     }
   ]
 }
