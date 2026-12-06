@@ -5,7 +5,7 @@
       "name": "ViceTuner",
       "repo": "HSgod/ps5-fpsunlocker-gta6",
       "asset_pattern": "(?i)(vicetuner|unlockfps).*\\.elf$",
-      "description": "GTA VI live tuner (formerly GTAVI-UnlockFPS): FPS unlock, frame gen, web UI on port 6160. Don't run with VI-Patch. Config: /data/vicetuner/config.txt",
+      "description": "GTA VI live tuner (formerly GTAVI-UnlockFPS): FPS unlock, frame gen, web UI on port 6160. Config: /data/vicetuner/config.txt",
       "category": "Game Patches"
     },
     {
