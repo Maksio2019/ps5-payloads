@@ -2,10 +2,10 @@
   "name": "My PS5 Payloads",
   "payloads": [
     {
-      "name": "GTAVI-UnlockFPS",
+      "name": "ViceTuner",
       "repo": "HSgod/ps5-fpsunlocker-gta6",
-      "asset_pattern": "(?i)unlockfps.*\\.elf$",
-      "description": "GTA VI FPS unlocker (game v01.002.001). Load BEFORE starting the game. Settings: /data/gtavi-unlockfps/fps.txt",
+      "asset_pattern": "(?i)(vicetuner|unlockfps).*\\.elf$",
+      "description": "GTA VI live tuner (formerly GTAVI-UnlockFPS): FPS unlock, frame gen, web UI on port 6160. Don't run with VI-Patch. Config: /data/vicetuner/config.txt",
       "category": "Game Patches"
     },
     {
