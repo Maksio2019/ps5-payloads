@@ -28,14 +28,14 @@
     {
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
       "description": "GTA VI patch pack (game v01.002.001): 60 FPS, PS5 preset on Pro, weather fix, hidden settings, FOV. Load before the game. Config: /data/vi-patch/vipatch.txt",
-      "last_update": "2026-12-04",
-      "version": "v1.9.4",
+      "last_update": "2026-12-06",
+      "version": "v1.9.5",
       "category": "Game Patches",
-      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3"
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6"
     },
     {
       "name": "auto-mvfg120",
