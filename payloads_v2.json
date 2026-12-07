@@ -3,15 +3,15 @@
   "payloads": [
     {
       "name": "ViceTuner",
-      "filename": "ViceTuner_v2.1.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
+      "filename": "ViceTuner_v2.1.1.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
       "description": "GTA VI live tuner (formerly GTAVI-UnlockFPS): FPS unlock, frame gen, web UI on port 6160. Config: /data/vicetuner/config.txt",
-      "last_update": "2026-12-06",
-      "version": "v2.1.0",
+      "last_update": "2026-12-07",
+      "version": "v2.1.1",
       "category": "Game Patches",
-      "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505"
+      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639"
     },
     {
       "name": "PoorDS4",
