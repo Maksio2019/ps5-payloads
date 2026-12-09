@@ -48,6 +48,18 @@
       "version": "v0.9",
       "category": "Game Patches",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
+    },
+    {
+      "name": "nexHEN",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "description": "All-in-one HEN: ELF loader (9021), FTP (2121), web server (8080), plugins, cheats, PKG installer. Replaces etaHEN/other HENs.",
+      "last_update": "2026-12-08",
+      "version": "v1.00",
+      "category": "Utilities",
+      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0"
     }
   ]
 }
