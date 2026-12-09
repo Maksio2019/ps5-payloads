@@ -28,6 +28,13 @@
       "asset_pattern": "(?i)^auto-mvfg120\\.elf$",
       "description": "Experimental frame generation for GTA VI (PPSA38500) on PS5 Pro: 40 to 120 FPS using the game's motion vectors.",
       "category": "Game Patches"
+    },
+    {
+      "name": "nexHEN",
+      "repo": "ItsJokerZz/nexHEN",
+      "asset_pattern": "(?i)^nexhen-ps5.*\\.elf$",
+      "description": "All-in-one HEN: ELF loader (9021), FTP (2121), web server (8080), plugins, cheats, PKG installer. Replaces etaHEN/other HENs.",
+      "category": "Utilities"
     }
   ]
 }
