@@ -3,15 +3,15 @@
   "payloads": [
     {
       "name": "ViceTuner",
-      "filename": "ViceTuner_v2.3.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
+      "filename": "ViceTuner_v2.3.1.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
       "description": "GTA VI live tuner (formerly GTAVI-UnlockFPS): FPS unlock, frame gen, web UI on port 6160. Config: /data/vicetuner/config.txt",
-      "last_update": "2026-12-11",
-      "version": "v2.3.0",
+      "last_update": "2026-12-13",
+      "version": "v2.3.1",
       "category": "Game Patches",
-      "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63"
+      "checksum": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f"
     },
     {
       "name": "PoorDS4",
@@ -52,14 +52,14 @@
     {
       "name": "nexHEN",
       "filename": "nexHEN-PS5.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
       "description": "All-in-one HEN: ELF loader (9021), FTP (2121), web server (8080), plugins, cheats, PKG installer. Replaces etaHEN/other HENs.",
-      "last_update": "2026-12-09",
-      "version": "v1.05",
+      "last_update": "2026-12-13",
+      "version": "v1.10",
       "category": "Utilities",
-      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1"
+      "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b"
     }
   ]
 }
