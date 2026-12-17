@@ -27,15 +27,15 @@
     },
     {
       "name": "Bazzite Loader",
-      "filename": "bazzite-bootc-loader-v3.5.4.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.4/bazzite-bootc-loader-v3.5.4.elf",
+      "filename": "bazzite-bootc-loader-v3.5.10.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.10/bazzite-bootc-loader-v3.5.10.elf",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.4/bazzite-bootc-loader-v3.5.4.elf",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.10/bazzite-bootc-loader-v3.5.10.elf",
       "description": "Boots ps5-bazzite-deck (Bazzite Linux) from USB/SSD. Stable releases only. Image version must match the loader.",
-      "last_update": "2026-12-13",
-      "version": "v3.5.4",
+      "last_update": "2026-12-16",
+      "version": "v3.5.10",
       "category": "Linux",
-      "checksum": "8af2cae7b106f715aad971796f61a8afb36eb8239cc041166ae8cc6bf94d8fcf"
+      "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99"
     }
   ]
 }
