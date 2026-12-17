@@ -2,18 +2,6 @@
   "name": "My PS5 Payloads",
   "payloads": [
     {
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.4.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-      "description": "GTA VI live tuner (formerly GTAVI-UnlockFPS): FPS unlock, frame gen, web UI on port 6160. Config: /data/vicetuner/config.txt",
-      "last_update": "2026-12-16",
-      "version": "v2.4.0",
-      "category": "Game Patches",
-      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98"
-    },
-    {
       "name": "PoorDS4",
       "filename": "PoorDS4.elf",
       "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4.elf",
@@ -24,30 +12,6 @@
       "version": "v0.2.0",
       "category": "Utilities",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c"
-    },
-    {
-      "name": "VI-Patch",
-      "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
-      "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
-      "description": "GTA VI patch pack (game v01.002.001): 60 FPS, PS5 preset on Pro, weather fix, hidden settings, FOV. Load before the game. Config: /data/vi-patch/vipatch.txt",
-      "last_update": "2026-12-06",
-      "version": "v1.9.5",
-      "category": "Game Patches",
-      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6"
-    },
-    {
-      "name": "auto-mvfg120",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
-      "description": "Experimental frame generation for GTA VI (PPSA38500) on PS5 Pro: 40 to 120 FPS using the game's motion vectors.",
-      "last_update": "2026-12-04",
-      "version": "v0.9",
-      "category": "Game Patches",
-      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
     },
     {
       "name": "nexHEN",
