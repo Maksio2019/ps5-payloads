@@ -35,6 +35,14 @@
       "asset_pattern": "(?i)^nexhen-ps5.*\\.elf$",
       "description": "All-in-one HEN: ELF loader (9021), FTP (2121), web server (8080), plugins, cheats, PKG installer. Replaces etaHEN/other HENs.",
       "category": "Utilities"
+    },
+    {
+      "name": "Bazzite Loader",
+      "repo": "VivaLaVent/ps5-bazzite-deck",
+      "asset_pattern": "(?i)^bazzite-bootc-loader-v[0-9.]+\\.elf$",
+      "stable_only": true,
+      "description": "Boots ps5-bazzite-deck (Bazzite Linux) from USB/SSD. Stable releases only. Image version must match the loader.",
+      "category": "Linux"
     }
   ]
 }

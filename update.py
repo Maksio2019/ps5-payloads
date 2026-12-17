@@ -28,12 +28,12 @@ def http_get(url, accept=None):
         return r.read()
 
 
-def latest_release(repo):
+def latest_release(repo, stable_only=False):
     accept = "application/vnd.github+json"
     try:
         return json.loads(http_get(f"https://api.github.com/repos/{repo}/releases/latest", accept))
     except urllib.error.HTTPError as e:
-        if e.code != 404:
+        if e.code != 404 or stable_only:
             raise
     # No "Latest" release (repo only publishes pre-releases): take the newest non-draft one.
     releases = json.loads(http_get(f"https://api.github.com/repos/{repo}/releases?per_page=10", accept))
@@ -94,7 +94,7 @@ def main():
     for src in sources["payloads"]:
         old = old_by_name.get(src["name"])
         try:
-            release = latest_release(src["repo"])
+            release = latest_release(src["repo"], src.get("stable_only", False))
             asset = pick_asset(release.get("assets", []), src.get("asset_pattern"))
             if not asset:
                 raise RuntimeError(f"no asset matched in release {release.get('tag_name')}")
