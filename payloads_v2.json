@@ -48,6 +48,18 @@
       "version": "v3.5.19",
       "category": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99"
+    },
+    {
+      "name": "FGNG",
+      "filename": "ps5-fg-ng-1.0.0.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "description": "FrameGen NextGeneration (replaces ps5-mvfg): 30>60, 40>120, 60>120 FPS via motion vectors or FSR 3.1. Send with the game closed. Settings in-game: Settings > FGNG Settings.",
+      "last_update": "2026-12-19",
+      "version": "v1.0.0",
+      "category": "Game Patches",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
     }
   ]
 }
