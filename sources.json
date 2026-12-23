@@ -29,6 +29,13 @@
       "stable_only": true,
       "description": "Boots ps5-bazzite-deck (Bazzite Linux) from USB/SSD. Stable releases only. Image version must match the loader.",
       "category": "Linux"
+    },
+    {
+      "name": "FGNG",
+      "repo": "Swordpdf/ps5-fgng",
+      "asset_pattern": "(?i)^ps5-fg-?ng-[0-9.]+\\.elf$",
+      "description": "FrameGen NextGeneration (replaces ps5-mvfg): 30>60, 40>120, 60>120 FPS via motion vectors or FSR 3.1. Send with the game closed. Settings in-game: Settings > FGNG Settings.",
+      "category": "Game Patches"
     }
   ]
 }
