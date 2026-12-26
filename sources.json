@@ -50,6 +50,14 @@
       "asset_pattern": "(?i)^sync-clock-auto[^/]*\\.elf$",
       "description": "Background version of Sync Clock: fixes the clock at startup and after every wake from rest mode. No web UI.",
       "category": "Utilities"
+    },
+    {
+      "name": "Leonida EE",
+      "repo": "lowbit/leonida-enhanced-edition",
+      "asset_pattern": "(?i)^leonida-ee\\.elf$",
+      "stable_only": true,
+      "description": "GTA VI patch pack (game 01.003.001 / 01.002.001): higher FPS at 120 Hz, weather/rain fixes, custom radio, camera/picture options, LEONIDA settings tab. Autoload after kstuff.",
+      "category": "Game Patches"
     }
   ]
 }
