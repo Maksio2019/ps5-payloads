@@ -74,18 +74,6 @@
       "checksum": "075a402e4c5f89f22ed50914a85a6fd846f5b2aaa8ae868efa313bec7ce6b690"
     },
     {
-      "name": "Sync Clock",
-      "filename": "sync-clock.elf",
-      "url": "https://github.com/Zubastic/PS5-Sync-Clock/releases/download/v1.0.2/sync-clock.elf",
-      "source": "https://github.com/Zubastic/PS5-Sync-Clock/releases",
-      "source_direct": "https://github.com/Zubastic/PS5-Sync-Clock/releases/download/v1.0.2/sync-clock.elf",
-      "description": "Set the system time from a web UI on port 5915 (for a dead CMOS battery). Never changes the clock on its own.",
-      "last_update": "2026-12-08",
-      "version": "v1.0.2",
-      "category": "Utilities",
-      "checksum": "0f1144eb4bc1bc894b1537fa64ede512223fc8945cd60e970661578c2162e39f"
-    },
-    {
       "name": "Sync Clock Auto",
       "filename": "sync-clock-auto.elf",
       "url": "https://github.com/Zubastic/PS5-Sync-Clock/releases/download/v1.0.2/sync-clock-auto.elf",

@@ -45,13 +45,6 @@
       "category": "Utilities"
     },
     {
-      "name": "Sync Clock",
-      "repo": "Zubastic/PS5-Sync-Clock",
-      "asset_pattern": "(?i)^sync-clock(?!-auto)[^/]*\\.elf$",
-      "description": "Set the system time from a web UI on port 5915 (for a dead CMOS battery). Never changes the clock on its own.",
-      "category": "Utilities"
-    },
-    {
       "name": "Sync Clock Auto",
       "repo": "Zubastic/PS5-Sync-Clock",
       "asset_pattern": "(?i)^sync-clock-auto[^/]*\\.elf$",
