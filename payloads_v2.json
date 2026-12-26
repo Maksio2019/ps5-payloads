@@ -84,6 +84,18 @@
       "version": "v1.0.2",
       "category": "Utilities",
       "checksum": "2285f2244f388d30688f3df13d540159072b24d4ca823828ddf141f0914aefda"
+    },
+    {
+      "name": "Leonida EE",
+      "filename": "leonida-ee.elf",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.1.0/leonida-ee.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.1.0/leonida-ee.elf",
+      "description": "GTA VI patch pack (game 01.003.001 / 01.002.001): higher FPS at 120 Hz, weather/rain fixes, custom radio, camera/picture options, LEONIDA settings tab. Autoload after kstuff.",
+      "last_update": "2026-12-26",
+      "version": "v3.1.0",
+      "category": "Game Patches",
+      "checksum": "8d664af96c72a66228ac714c2a8296ce70a6ea7f7bd6a6ebf97afc019ff0edd6"
     }
   ]
 }
