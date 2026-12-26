@@ -45,13 +45,6 @@
       "category": "Utilities"
     },
     {
-      "name": "PS5 REBORN",
-      "repo": "manchildtechnologies-ui/PS5-REBORN",
-      "asset_pattern": "(?i)reborn[^/]*\\.elf$",
-      "description": "Brings back friends, messages, parties and news on the PS5 home screen. Runs on the PS5 only; setup by QR code. FW 13.60.",
-      "category": "Utilities"
-    },
-    {
       "name": "Sync Clock",
       "repo": "Zubastic/PS5-Sync-Clock",
       "asset_pattern": "(?i)^sync-clock(?!-auto)[^/]*\\.elf$",
