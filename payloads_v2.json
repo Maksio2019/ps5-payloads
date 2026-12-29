@@ -39,15 +39,15 @@
     },
     {
       "name": "Bazzite Loader",
-      "filename": "bazzite-bootc-loader-v3.5.21.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.21/bazzite-bootc-loader-v3.5.21.elf",
+      "filename": "bazzite-bootc-loader-v3.5.24.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.24/bazzite-bootc-loader-v3.5.24.elf",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.21/bazzite-bootc-loader-v3.5.21.elf",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.24/bazzite-bootc-loader-v3.5.24.elf",
       "description": "Boots ps5-bazzite-deck (Bazzite Linux) from USB/SSD. Stable releases only. Image version must match the loader.",
-      "last_update": "2026-12-23",
-      "version": "v3.5.21",
+      "last_update": "2026-12-28",
+      "version": "v3.5.24",
       "category": "Linux",
-      "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99"
+      "checksum": "3062ae56dcb62d7b3309321d8a57aca45dcd9361e3b0e40b890001a7030ae23c"
     },
     {
       "name": "Spotless",
@@ -64,14 +64,14 @@
     {
       "name": "Spotify Card",
       "filename": "spotify-card.elf",
-      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.2/spotify-card.elf",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.3/spotify-card.elf",
       "source": "https://github.com/Maksio2019/ps5-spotify-card/releases",
-      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.2/spotify-card.elf",
+      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.3/spotify-card.elf",
       "description": "Spotify in the PS5's own music card (Control Center > Music) without PSN: playlists, search, queue.",
       "last_update": "2026-12-29",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "category": "Utilities",
-      "checksum": "e09f5d784657d3c7bec504daa5eced5b624edc08bbb5d79f204f1491c8a15996"
+      "checksum": "1043a1e7cc259de00e858bb0a519cb29c6f8d666296dc1625911f4047fd39961"
     },
     {
       "name": "Sync Clock Auto",
@@ -88,14 +88,14 @@
     {
       "name": "Leonida EE",
       "filename": "leonida-ee.elf",
-      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
       "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
+      "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
       "description": "GTA VI patch pack (game 01.003.001 / 01.002.001): higher FPS at 120 Hz, weather/rain fixes, custom radio, camera/picture options, LEONIDA settings tab. Autoload after kstuff.",
-      "last_update": "2026-12-27",
-      "version": "v3.2.0",
+      "last_update": "2026-12-29",
+      "version": "v3.3.0",
       "category": "Game Patches",
-      "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c"
+      "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c"
     }
   ]
 }
