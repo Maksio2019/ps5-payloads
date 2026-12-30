@@ -64,14 +64,14 @@
     {
       "name": "Spotify Card",
       "filename": "spotify-card.elf",
-      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.4/spotify-card.elf",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.7.0/spotify-card.elf",
       "source": "https://github.com/Maksio2019/ps5-spotify-card/releases",
-      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.4/spotify-card.elf",
+      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.7.0/spotify-card.elf",
       "description": "Spotify in the PS5's own music card (Control Center > Music) without PSN: playlists, search, queue.",
-      "last_update": "2026-12-29",
-      "version": "v0.6.4",
+      "last_update": "2026-12-30",
+      "version": "v0.7.0",
       "category": "Utilities",
-      "checksum": "991d7b741eaa0991b897139a3fda1ebfeedf81c5c8663dfb74983504f27850ba"
+      "checksum": "c53e50432af235c8fd55d45d5ec7052d68867748881302fbf30243d3a40f94e7"
     },
     {
       "name": "Sync Clock Auto",
